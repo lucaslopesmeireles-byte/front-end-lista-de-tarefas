@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+        #tarefas-lista { margin-top: 20px; border-top: 1px solid #ccc; padding-top: 10px; }
+        .tarefa-item { border: 1px solid #eee; padding: 10px; margin-bottom: 5px; }
+        button { margin-left: 10px; cursor: pointer; }
